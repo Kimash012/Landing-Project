@@ -1,0 +1,149 @@
+*{
+    padding:0;
+    margin:0;
+    font-family: Roboto, Arial, Helvetica, sans-serif;   
+}
+.top{
+    background: #1f2937;
+    font-size: 24px;
+    padding:15px;
+}
+.logo{
+    width: 150px;
+}
+
+.header-links{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+}
+
+ul{
+    display: flex;
+    gap:20px;
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: #8A9098;
+}
+
+
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding:40px;
+    gap:10px;
+    color:white;
+}
+
+
+h1,p{
+    padding: 15px;
+}
+
+.main-img{
+    width: 400px;   
+    border-radius: 6px; 
+    flex: 0 1 200px;
+    height: auto;
+
+    
+}
+
+button{
+    margin: 14px;
+    width:150px;
+    height: 50px;
+    font-size: 30px;
+    background-color: #3882F6;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+.catalog{
+    margin: 20px;
+    
+}
+
+.catalog-header{
+    text-align: center;
+    padding-top: 40px;
+}
+.catalog-content{
+    display: flex;
+    padding: 10px;
+    justify-content: center;
+    gap:10px;
+    flex-wrap: wrap;
+    
+}
+.catalog-image{
+    padding: 50px;
+    width: 200px;
+    text-align: center;
+    }
+    .catalog-image p{
+        font-size: 24px;
+    }
+    .catalog-image img{
+        height: 300px;
+    }
+
+    .testimonial{
+        background-color: #E5E7EB;
+        padding: 60px;
+    }
+
+    .testimonial p{
+        font-size: 36px;
+        color:#1F2937 ;
+        width: 90%;
+        justify-content: center;
+    }
+    .testimonial-text{
+        text-align: center; 
+        font-style: italic;
+        font-weight: 300;
+
+    }
+    .testimonial-name{
+        text-align: right;
+        font-weight: bold;
+    }
+
+    .sign-up{
+        margin: 20px;
+    }
+    .call{
+        margin:80px;
+        padding: 40px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        background-color: #3882F6;
+        border-radius: 12px;
+    }
+
+    .call-text{
+        font-size: 26px;
+        color: white;
+    }
+    .call-button{
+    margin-top: 30px;
+     border: 1px solid white; 
+     font-size: 26px;  
+     height: 40px;
+     width: 170px; 
+    }
+    footer{
+        background-color: #1F2937;
+        color: white;
+        text-align: center;
+        font-size: 26;
+    }
